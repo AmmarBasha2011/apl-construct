@@ -1,0 +1,18 @@
+{
+  "name": "construct",
+  "version": "1.0.0",
+  "title": "مكتبة construct للغة APL",
+  "description": "محلل البيانات الثنائية. كلمات عربية للغة APL تلف حزمة construct.",
+  "entry": "construct_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "construct"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "construct"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-construct"
+}
