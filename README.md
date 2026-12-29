@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة construct للغة APL
 
 محلل البيانات الثنائية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `construct`.
